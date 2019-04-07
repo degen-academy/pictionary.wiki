@@ -25,7 +25,7 @@ This is basically a much more streamlined way of telling you "go to this webpage
 * git - our version control software, how we're going to make commits and add things to github
 * vscode - our code editor, you can use any you want but vscode's typescript integration is very nice, and I have some nice workspace settings here as well
 * nodejs - our javascript runtime environment, how we're able to run our javascript code on our computer without a browser
-* yarn - our package management for our javascript libraries, in other words how we're able to manage external libraries
+* yarn - our package management for external javascript dependencies
 
 
 ### Installing app dependencies
