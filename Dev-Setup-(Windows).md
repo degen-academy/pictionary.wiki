@@ -13,6 +13,7 @@ Explanation:
 The repository is where we we host our code. This is how we're going to collaborate, like a google docs but for code.
 
 ### Installing a package manager
+Follow the instructions to [install chocolatey, a windows package manager](https://chocolatey.org/install), and then run the following commands:
 ```
 choco install -y git vscode
 choco install -y nodejs yarn
