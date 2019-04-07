@@ -6,7 +6,8 @@ Open up Powershell as an Administrator, and type the following commands:
 ```
 cd ~
 mkdir ~/workspace
-cd ~/workspace && git clone https://github.com/degen-academy/pictionary.git
+cd ~/workspace
+git clone https://github.com/degen-academy/pictionary.git
 ```
 
 Explanation:
