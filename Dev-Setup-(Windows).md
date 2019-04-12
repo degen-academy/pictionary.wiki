@@ -32,6 +32,7 @@ The repository is where we we host our code. This is how we're going to collabor
 
 ### Installing app dependencies
 ```
+cd pictionary
 cd js-app
 yarn install
 ```
