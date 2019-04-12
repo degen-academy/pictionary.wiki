@@ -1,18 +1,5 @@
 ## One-Time Setup
 
-### Cloning the repository
-Open up Powershell as an Administrator, and type the following commands:
-
-```
-cd ~
-mkdir workspace
-cd workspace
-git clone https://github.com/degen-academy/pictionary.git
-```
-
-Explanation:
-The repository is where we we host our code. This is how we're going to collaborate, like a google docs but for code.
-
 ### Installing a package manager
 Follow the instructions to [install chocolatey, a windows package manager](https://chocolatey.org/install), and then run the following commands:
 ```
@@ -26,6 +13,21 @@ This is basically a much more streamlined way of telling you "go to this webpage
 * vscode - our code editor, you can use any you want but vscode's typescript integration is very nice, and I have some nice workspace settings here as well
 * nodejs - our javascript runtime environment, how we're able to run our javascript code on our computer without a browser
 * yarn - our package management for external javascript dependencies
+
+
+
+### Cloning the repository
+Open up Powershell as an Administrator, and type the following commands:
+
+```
+cd ~
+mkdir workspace
+cd workspace
+git clone https://github.com/degen-academy/pictionary.git
+```
+
+Explanation:
+The repository is where we we host our code. This is how we're going to collaborate, like a google docs but for code.
 
 
 ### Installing app dependencies
